@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Tema gelap tanpa action bar dan TANPA mode fullscreen: status bar dan navigation bar
+        tetap tampil tetapi transparan, tanpa scrim. Konten digambar sampai tepi layar.
+    -->
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:windowSplashScreenBackground">@color/bg_dark</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_transparent</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/bg_dark</item>
+    </style>
+
+    <!-- Animasi popup dropdown pilih negara (dipakai PopupWindow). -->
+    <style name="PopupDropdown">
+        <item name="android:windowEnterAnimation">@anim/popup_dropdown_in</item>
+        <item name="android:windowExitAnimation">@anim/popup_dropdown_out</item>
+    </style>
+</resources>

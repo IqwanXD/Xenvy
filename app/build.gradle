@@ -1,0 +1,29 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'ru.xenvy.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'ru.xenvy.app'
+        minSdk 21
+        targetSdk 34
+        versionCode 9854
+        versionName '0.32'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
+
+// Tanpa dependensi androidx / appcompat / material.

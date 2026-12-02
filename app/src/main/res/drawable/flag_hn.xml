@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bendera HN (vektor / SVG-style, disederhanakan) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="24dp"
+    android:viewportWidth="36"
+    android:viewportHeight="24">
+    <path android:fillColor="#00BCE4" android:pathData="M0,0.0h36v8.0h-36z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M0,8.0h36v8.0h-36z"/>
+    <path android:fillColor="#00BCE4" android:pathData="M0,16.0h36v8.0h-36z"/>
+    <path android:fillColor="#00BCE4" android:pathData="M18.0,11.0 18.24,11.68 18.95,11.69 18.38,12.12 18.59,12.81 18.0,12.4 17.41,12.81 17.62,12.12 17.05,11.69 17.76,11.68z"/>
+    <path android:fillColor="#00BCE4" android:pathData="M14.0,9.5 14.24,10.18 14.95,10.19 14.38,10.62 14.59,11.31 14.0,10.9 13.41,11.31 13.62,10.62 13.05,10.19 13.76,10.18z"/>
+    <path android:fillColor="#00BCE4" android:pathData="M14.0,12.5 14.24,13.18 14.95,13.19 14.38,13.62 14.59,14.31 14.0,13.9 13.41,14.31 13.62,13.62 13.05,13.19 13.76,13.18z"/>
+    <path android:fillColor="#00BCE4" android:pathData="M22.0,9.5 22.24,10.18 22.95,10.19 22.38,10.62 22.59,11.31 22.0,10.9 21.41,11.31 21.62,10.62 21.05,10.19 21.76,10.18z"/>
+    <path android:fillColor="#00BCE4" android:pathData="M22.0,12.5 22.24,13.18 22.95,13.19 22.38,13.62 22.59,14.31 22.0,13.9 21.41,14.31 21.62,13.62 21.05,13.19 21.76,13.18z"/>
+</vector>

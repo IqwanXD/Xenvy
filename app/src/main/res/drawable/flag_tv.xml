@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bendera TV (vektor / SVG-style, disederhanakan) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="24dp"
+    android:viewportWidth="36"
+    android:viewportHeight="24">
+    <path android:fillColor="#009CDE" android:pathData="M0,0h36v24h-36z"/>
+    <path android:fillColor="#012169" android:pathData="M0,0h18v12h-18z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M7.8,0h2.4v12h-2.4z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M0,4.8h18v2.4h-18z"/>
+    <path android:fillColor="#C8102E" android:pathData="M8.4,0h1.2v12h-1.2z"/>
+    <path android:fillColor="#C8102E" android:pathData="M0,5.4h18v1.2h-18z"/>
+    <path android:fillColor="#FEDD00" android:pathData="M22.0,16.8 22.29,17.6 23.14,17.63 22.48,18.15 22.71,18.97 22.0,18.5 21.29,18.97 21.52,18.15 20.86,17.63 21.71,17.6z"/>
+    <path android:fillColor="#FEDD00" android:pathData="M26.0,13.8 26.29,14.6 27.14,14.63 26.48,15.15 26.71,15.97 26.0,15.5 25.29,15.97 25.52,15.15 24.86,14.63 25.71,14.6z"/>
+    <path android:fillColor="#FEDD00" android:pathData="M30.0,9.8 30.29,10.6 31.14,10.63 30.48,11.15 30.71,11.97 30.0,11.5 29.29,11.97 29.52,11.15 28.86,10.63 29.71,10.6z"/>
+    <path android:fillColor="#FEDD00" android:pathData="M32.0,3.8 32.29,4.6 33.14,4.63 32.48,5.15 32.71,5.97 32.0,5.5 31.29,5.97 31.52,5.15 30.86,4.63 31.71,4.6z"/>
+</vector>

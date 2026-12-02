@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bendera DO (vektor / SVG-style, disederhanakan) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="24dp"
+    android:viewportWidth="36"
+    android:viewportHeight="24">
+    <path android:fillColor="#002D62" android:pathData="M0,0h15.5v9.5h-15.5z"/>
+    <path android:fillColor="#CE1126" android:pathData="M20.5,0h15.5v9.5h-15.5z"/>
+    <path android:fillColor="#CE1126" android:pathData="M0,14.5h15.5v9.5h-15.5z"/>
+    <path android:fillColor="#002D62" android:pathData="M20.5,14.5h15.5v9.5h-15.5z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M15.5,0h5v24h-5z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M0,9.5h36v5h-36z"/>
+    <path android:fillColor="#006600" android:pathData="M16.4,12a1.6,1.6 0 1,0 3.2,0a1.6,1.6 0 1,0 -3.2,0z"/>
+</vector>
