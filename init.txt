@@ -1,0 +1,4 @@
+Nama proyek: KoneksiAman
+Nama aplikasi: Xenvy
+Nama paket: ru.xenvy.app
+Versi: 0.32 (9854)
